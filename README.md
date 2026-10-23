@@ -2,9 +2,9 @@
 
 - protos for an anime game with star and rail (last repo got deleted due to github stuff)
 
-## Latest version: 4.6.52
+## Latest version: 4.6.54
 
-- 4.6.52 means 4.7 beta so the proto will prob work for 4.7 as well (ofc they can add more protos in v2, v3, v4, etc)
+- 4.6.54 means 4.7 beta so the proto will prob work for 4.7 as well (ofc they can add more protos in v2, v3, v4, etc)
 
 ## Note
 
