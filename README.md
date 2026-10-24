@@ -16,7 +16,7 @@
 
 ## Note
 
-If you use code from this project, please credit [capyb22222](https://github.com/capyb22222) somewhere in your project.
+If you use code from this project, please credit [CapyTeam](https://codeberg.org/CapyTeam) somewhere in your project.
 
 ## Support
 
